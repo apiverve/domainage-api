@@ -26,6 +26,7 @@ declare module '@apiverve/domainage' {
 
   interface DomainAgeData {
       domain:              null | string;
+      registrableDomain:   null | string;
       createdDate:         Date | null;
       domainAgeDays:       number | null;
       domainAgeMonths:     number | null;
