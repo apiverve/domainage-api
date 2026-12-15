@@ -35,6 +35,9 @@ namespace APIVerve.API.DomainAge
         [JsonProperty("domain")]
         public string Domain { get; set; }
 
+        [JsonProperty("registrableDomain")]
+        public string RegistrableDomain { get; set; }
+
         [JsonProperty("createdDate")]
         public DateTimeOffset? CreatedDate { get; set; }
 
