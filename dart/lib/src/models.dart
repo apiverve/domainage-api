@@ -57,6 +57,7 @@ class PremiumInfo {
 
 class DomainageData {
   String? domain;
+  String? registrableDomain;
   String? createdDate;
   num? domainAgeDays;
   num? domainAgeMonths;
@@ -70,6 +71,7 @@ class DomainageData {
 
   DomainageData({
     this.domain,
+    this.registrableDomain,
     this.createdDate,
     this.domainAgeDays,
     this.domainAgeMonths,
@@ -84,6 +86,7 @@ class DomainageData {
 
   factory DomainageData.fromJson(Map<String, dynamic> json) => DomainageData(
       domain: json['domain'],
+      registrableDomain: json['registrableDomain'],
       createdDate: json['createdDate'],
       domainAgeDays: json['domainAgeDays'],
       domainAgeMonths: json['domainAgeMonths'],

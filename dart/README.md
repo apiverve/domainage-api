@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_domainage: ^1.2.7
+  apiverve_domainage: ^1.2.8
 ```
 
 Then run:
@@ -53,16 +53,17 @@ void main() async {
   "error": null,
   "data": {
     "domain": "myspace.com",
+    "registrableDomain": "myspace.com",
     "createdDate": "1996-02-22T05:00:00Z",
-    "domainAgeDays": 11193,
-    "domainAgeMonths": 367,
-    "domainAgeYears": 30.6,
-    "domainAgeText": "30 years, 7 months",
+    "domainAgeDays": 11248,
+    "domainAgeMonths": 369,
+    "domainAgeYears": 30.8,
+    "domainAgeText": "30 years, 9 months",
     "ageCategory": "veteran",
     "isNewlyRegistered": false,
     "expirationDate": "2029-02-23T05:00:00Z",
     "lastUpdatedDate": "2023-01-17T00:16:21Z",
-    "daysSinceLastUpdate": 1367
+    "daysSinceLastUpdate": 1422
   }
 }
 ```
